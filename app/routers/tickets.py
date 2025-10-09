@@ -134,7 +134,7 @@ async def get_ticket_detail(
 # -----------------------------
 # UPDATE Ticket Status
 # -----------------------------
-@router.patch("/{ticket_id}")
+'''@router.patch("/{ticket_id}")
 async def update_ticket(
     ticket_id: str,
     data: dict,
@@ -211,3 +211,4 @@ async def delete_ticket(
 
     return {"message": "Ticket deleted"}
 
+'''
